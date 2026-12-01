@@ -1,0 +1,65 @@
+body {
+    background-image: url(img/fundo-menu.avif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+a {
+    width: 220px;
+    color: rgb(0, 191, 255);
+    text-shadow: 0 0 1vw lightblue,
+                 0 0 2vw lightblue,
+                 0 0 4vw lightblue,
+                 0 0 8vw lightblue,
+                 0 0 16vw lightblue;
+    text-decoration: none;
+    font-family: "Zen Dots", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 40px;
+    transition: all 0.3s ease-out;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    list-style: none;
+
+}
+
+.nav-item {
+    position: relative;
+    margin: 30px;
+}
+
+a:hover {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    color: white;
+    text-shadow: 0 0 1vw white,
+                 0 0 2vw white,
+                 0 0 4vw white,
+                 0 0 8vw white,
+                 0 0 16vw white;
+}
+
+a::after {
+    content: '';
+    position: absolute;
+    height: 3px;
+    width: 85%;
+    background-color: rgb(255, 255, 255);
+    left: 0;
+    bottom: 0;
+    transform: scale(0);
+    transition: all 0.3s ease-out;    
+    transform-origin:  bottom left;
+}
+
+a:hover::after {
+    border-radius: 8px;
+    transform: scale(1.2);
+
+}

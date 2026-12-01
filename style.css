@@ -27,7 +27,9 @@ main {
     margin-left: 250px;
 }
 section {
-    background-image: url(img/fundo-login_portifolio.png);
+    background-image: url(img/fundo-form2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
     display: flex;
     justify-content: center;
     align-items: center;
