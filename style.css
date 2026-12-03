@@ -27,7 +27,7 @@ main {
     margin-left: 250px;
 }
 section {
-    background-image: url(img/fundo-form2.png);
+    background-image: url(img/fundo-form.png);
     background-repeat: no-repeat;
     background-size: cover;
     display: flex;

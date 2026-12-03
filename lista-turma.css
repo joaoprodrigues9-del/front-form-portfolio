@@ -1,0 +1,76 @@
+body{
+    background-image: url(img/fundo-list.png);
+    background-size: 100%;
+}
+
+
+table{
+    color: rgb(255, 255, 255);
+    width: 100%;
+    justify-content: start;
+    align-items: center;
+    margin: auto;
+    border-collapse: collapse;
+    margin-right: 600px;
+    margin-top: 50px;
+}
+th, td{
+    border: 1px solid gray;
+}
+
+.thead {
+    background-color: #9b0000e3;
+    margin: 0;
+}
+
+.cinza {
+    background-color: rgba(255, 0, 0, 0.904);
+}
+.branco{
+    background-color: rgba(226, 226, 226, 0.904);
+    color: black;
+}
+
+body {
+    font-family: "Sansation", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    background-color: black;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: space-around;
+    background-color: red;
+    padding: 12px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-around;
+    transition: all 0.5s ease-out;
+}
+
+a:hover {
+    color: rgb(255, 255, 255);
+    transform: scale(1.2);
+}
+
+.a-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 80%;
+}
+h1{
+    font-size: 40px;
+    color: red;
+    margin-top: 150px;
+    margin-left: 800px;
+}

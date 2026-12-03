@@ -1,22 +1,22 @@
 body {
-    background-image: url(img/fundo-menu.avif);
+    background-image: url(img/fundo-menu.jpg);
     background-repeat: no-repeat;
     background-size: cover;
 }
 
 a {
     width: 220px;
-    color: rgb(0, 191, 255);
-    text-shadow: 0 0 1vw lightblue,
-                 0 0 2vw lightblue,
-                 0 0 4vw lightblue,
-                 0 0 8vw lightblue,
-                 0 0 16vw lightblue;
+    color: gold;
+    text-shadow: 0 0 1vw gold,
+                 0 0 2vw gold,
+                 0 0 4vw gold,
+                 0 0 8vw gold,
+                 0 0 16vw gold;
     text-decoration: none;
-    font-family: "Zen Dots", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 40px;
+   font-family: "Petit Formal Script", cursive;
+  font-weight: 800;
+  font-style: normal;
+    font-size: 55px;
     transition: all 0.3s ease-out;
 }
 
@@ -26,31 +26,32 @@ a {
     align-items: center;
     flex-direction: column;
     list-style: none;
+    margin-left: 1100px;
 
 }
 
 .nav-item {
     position: relative;
-    margin: 30px;
+    margin-bottom: 140px;
 }
 
 a:hover {
-    color: rgb(255, 255, 255);
-    text-decoration: none;
-    color: white;
-    text-shadow: 0 0 1vw white,
-                 0 0 2vw white,
-                 0 0 4vw white,
-                 0 0 8vw white,
-                 0 0 16vw white;
+
+    text-decoration: none;    
+    color: rgb(252, 252, 124);
+    text-shadow: 0 0 1vw rgb(252, 252, 124),
+                 0 0 2vw rgb(252, 252, 124),
+                 0 0 4vw rgb(252, 252, 124),
+                 0 0 8vw rgb(252, 252, 124),
+                 0 0 16vw rgb(252, 252, 124);
 }
 
 a::after {
     content: '';
     position: absolute;
-    height: 3px;
+    height: 5px;
     width: 85%;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(252, 252, 124);
     left: 0;
     bottom: 0;
     transform: scale(0);
@@ -59,7 +60,7 @@ a::after {
 }
 
 a:hover::after {
-    border-radius: 8px;
+    border-radius: 15px;
     transform: scale(1.2);
 
 }
