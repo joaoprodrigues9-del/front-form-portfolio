@@ -1,12 +1,13 @@
 body{
-    background-image: url(img/fundo-list.png);
-    background-size: 100%;
+    background-image: url(img/fundo-lista.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 
 table{
-    color: rgb(255, 255, 255);
-    width: 100%;
+    color: rgb(0, 0, 0);
+    width: 60%;
     justify-content: start;
     align-items: center;
     margin: auto;
@@ -15,19 +16,19 @@ table{
     margin-top: 50px;
 }
 th, td{
-    border: 1px solid gray;
+    border: 1px solid rgb(255, 255, 255);
 }
 
 .thead {
-    background-color: #9b0000e3;
+    background-color: rgb(189, 160, 0);
     margin: 0;
 }
 
 .cinza {
-    background-color: rgba(255, 0, 0, 0.904);
+    background-color: gold;
 }
 .branco{
-    background-color: rgba(226, 226, 226, 0.904);
+    background-color: white;
     color: black;
 }
 
@@ -41,7 +42,7 @@ body {
 .nav-menu {
     display: flex;
     justify-content: space-around;
-    background-color: red;
+    background-color: gold;
     padding: 12px;
     position: fixed;
     top: 0;
@@ -51,14 +52,14 @@ body {
 
 a {
     text-decoration: none;
-    color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
     display: flex;
     justify-content: space-around;
     transition: all 0.5s ease-out;
 }
 
 a:hover {
-    color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
     transform: scale(1.2);
 }
 
@@ -70,7 +71,7 @@ a:hover {
 }
 h1{
     font-size: 40px;
-    color: red;
+    color: gold;
     margin-top: 150px;
     margin-left: 800px;
 }

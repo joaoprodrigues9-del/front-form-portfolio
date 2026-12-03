@@ -1,66 +1,54 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-image: url(img/fundo-menu.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
+    font-family: "Sansation", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    background-image: url(img/fundo-menu.avif);
+    background-size: 100%;
+}
+
+section{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 300px;
+
+}
+
+button {
+    width: 300px;
+    height: 300px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+    font-size: 25px;
+    font-family: "Sansation", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    transition: all 0.3s ease-in-out;
+
+}
+
+button:hover {
+    transform: scale(1.2);
+    box-shadow: 0px 5px 10px rgb(0, 0, 0);
 }
 
 a {
-    width: 220px;
-    color: gold;
-    text-shadow: 0 0 1vw gold,
-                 0 0 2vw gold,
-                 0 0 4vw gold,
-                 0 0 8vw gold,
-                 0 0 16vw gold;
+    width: 165px;
+    margin: auto;
     text-decoration: none;
-   font-family: "Petit Formal Script", cursive;
-  font-weight: 800;
-  font-style: normal;
-    font-size: 55px;
-    transition: all 0.3s ease-out;
-}
-
-.nav-menu {
+    color: rgb(19, 33, 114);
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
+    transition: all 0.3s ease-in-out;
+}
+
+.a-menu {
+    display: flex;
     align-items: center;
-    flex-direction: column;
-    list-style: none;
-    margin-left: 1100px;
-
-}
-
-.nav-item {
-    position: relative;
-    margin-bottom: 140px;
-}
-
-a:hover {
-
-    text-decoration: none;    
-    color: rgb(252, 252, 124);
-    text-shadow: 0 0 1vw rgb(252, 252, 124),
-                 0 0 2vw rgb(252, 252, 124),
-                 0 0 4vw rgb(252, 252, 124),
-                 0 0 8vw rgb(252, 252, 124),
-                 0 0 16vw rgb(252, 252, 124);
-}
-
-a::after {
-    content: '';
-    position: absolute;
-    height: 5px;
-    width: 85%;
-    background-color: rgb(252, 252, 124);
-    left: 0;
-    bottom: 0;
-    transform: scale(0);
-    transition: all 0.3s ease-out;    
-    transform-origin:  bottom left;
-}
-
-a:hover::after {
-    border-radius: 15px;
-    transform: scale(1.2);
-
+    justify-content: space-around;
+    width: 80%;
 }
